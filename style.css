@@ -50,8 +50,8 @@ nav a:hover{text-decoration:underline;text-underline-offset:4px}
 .deep{background:var(--deep);color:#fff}
 .deep .ways p{color:#cfc4f5}
 .ways{margin:clamp(24px,4vw,44px) 0 0;display:grid}
-.ways div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) auto;gap:8px 32px;padding:20px 0;border-top:1px solid #4a3590;align-items:baseline}
-.ways b{color:var(--sun);white-space:nowrap}
+.ways div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) 8em;gap:8px 32px;padding:20px 0;border-top:1px solid #4a3590;align-items:baseline}
+.ways b{color:var(--sun);white-space:nowrap;text-align:right}
 
 .deep .fine{margin-top:28px;padding-top:20px;border-top:1px solid #4a3590;color:#cfc4f5;max-width:none}
 
